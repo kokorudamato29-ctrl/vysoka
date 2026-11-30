@@ -1,0 +1,2 @@
+# vysoka
+porovnávac vysokoskolsých odborov
